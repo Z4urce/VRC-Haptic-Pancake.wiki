@@ -1,7 +1,5 @@
 # Welcome to the Haptic Pancake wiki!
 
-First you need to chose 
-|| Vibration Motor | M3 Nuts  |
-| ------------- | ------------- | ------------- |
-| haptic_pancake_v1.0.stl | ✅  | ❌ |
-| haptic_pancake_v2.0_M3.stl  | ✅  | ✅ |
+1. [Make you own!](https://github.com/Z4urce/VRC-Haptic-Pancake/wiki/Making-the-Pancake)
+2. Prepare your avatar
+3. Using the haptic bridge software
