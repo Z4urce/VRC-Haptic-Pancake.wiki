@@ -1,9 +1,10 @@
 # 1. Set up the components
 1. Add a VRC Contact Receiver component to each bone where you wear your tracker.
-2. Ensure proper positioning and enable only "Allow Others" in the Filtering settings.
-3. Define which collision tags will trigger haptics by adding specific collision tags.
-4. Set the Receiver Type to Proximity (currently the only supported type in the bridge app).
-5. Come up with a unique name for the parameter (e.g., 'LeftFootTouched').
+2. Ensure proper positioning, shape type and size.
+3. Enable only "Allow Others" in the Filtering settings.
+4. Define which collision tags will trigger haptics by adding specific collision tags.
+5. Set the Receiver Type to Proximity (currently the only supported type in the bridge app).
+6. Come up with a unique name for the parameter (e.g., 'LeftFootTouched').
 
 ![unity](https://github.com/Z4urce/VRC-Haptic-Pancake/assets/32299536/be98b002-d48b-4d81-9b88-004c9c2c5e3a)
 
