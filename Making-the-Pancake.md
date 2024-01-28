@@ -14,12 +14,12 @@ I designed the models to be easy to print. Lay them flat on the print bed and pr
 ![print settings](https://github.com/Z4urce/VRC-Haptic-Pancake/assets/32299536/99f9f704-3d71-4df1-bdcc-ad5973c7eaf5)
 
 # 3. Placing parts into the pancake
-## V1.0 - Place the motor to its designated spot
+## V1.0
 Snap the motor inside its socket as it is shown on the following picture:
 
 ![pancake](https://github.com/Z4urce/VRC-Haptic-Pancake/assets/32299536/53a28a3b-872a-41a4-a798-98e3f78e130b)
 
-## V2.0 - Place the motor and nuts to their designated spot
+## V2.0
 1. Place the motor first (You can peel off the paper from its backside and glue it to its socket)
 2. Insert the motor's cables into the holes located on the side of the nut panel. Red cable goes to the right one, Black/Blue goes to the left one.
 3. Place the nuts inside their sockets and apply pressure to them until it snaps into place.
