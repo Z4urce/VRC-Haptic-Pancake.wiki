@@ -2,4 +2,4 @@
 
 1. [Make you own](https://github.com/Z4urce/VRC-Haptic-Pancake/wiki/Make-the-Pancake) or [Order it from me](https://forms.gle/4ox4RN4ix13dmgwi8)
 2. [Prepare your avatar](https://github.com/Z4urce/VRC-Haptic-Pancake/wiki/Prepare-your-Avatar)
-3. [Use the haptic bridge software](https://github.com/Z4urce/VRC-Haptic-Pancake/wiki/Use-the-'Haptic-Pancake-Bridge'-app)
+3. [Use the 'Haptic Pancake Bridge' app](https://github.com/Z4urce/VRC-Haptic-Pancake/wiki/Use-the-'Haptic-Pancake-Bridge'-app)
