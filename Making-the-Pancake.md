@@ -1,7 +1,7 @@
 # 1. Download the model
 
 Select the best version for your needs:
-|| [1x 10x2mm Vibration Motor required](https://www.aliexpress.com/item/1005004653448729.html "Link to Aliexpres") | [2x M3 Nuts required](https://boltingspecialist.com/dimensions/din-934-hex-nuts/ "By this standard") | Easy to apply and remove |
+|| [1x 10x2mm Vibration Motor required](https://www.aliexpress.com/item/1005004653448729.html "Link to Aliexpres") | [2x M3 Nuts required](https://boltingspecialist.com/dimensions/din-934-hex-nuts/ "By this standard") | [Easy to apply and remove](#4-applying-the-pancake-on-the-tracker) |
 | ------------- | ------------- | ------------- | ------------- |
 | [haptic_pancake_v1.0.stl](https://github.com/Z4urce/VRC-Haptic-Pancake/blob/main/3DPrintableFiles/haptic_pancake_v1.0.stl) | ✅  | ❌ | ❌ |
 | [haptic_pancake_v2.0_M3.stl](https://github.com/Z4urce/VRC-Haptic-Pancake/blob/main/3DPrintableFiles/haptic_pancake_v2.0_M3.stl)  | ✅  | ✅ | ✅ |
