@@ -8,7 +8,9 @@ Select the best version for your needs:
 
 I personally recommend the updated version, but if you can't get the M3 screws, the first version would be sufficient as well.
 
-# 2. Print the model (Or use a printing service)
+# 2. Print the model
+(Or use a printing service)
+
 I designed the models to be easy to print. Lay them flat on the print bed and print them using 0.16mm as layer height.
 
 ![print settings](https://github.com/Z4urce/VRC-Haptic-Pancake/assets/32299536/99f9f704-3d71-4df1-bdcc-ad5973c7eaf5)
