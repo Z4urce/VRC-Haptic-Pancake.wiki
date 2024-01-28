@@ -26,7 +26,7 @@ Snap the motor inside its socket as it is shown on the following picture:
 2. Insert the motor's cables into the holes located on the side of the nut panel. Red cable goes to the right one, Black/Blue goes to the left one.
 3. Place the nuts inside their sockets and apply pressure to them until it snaps into place.
 
-![motor_and_nuts](https://github.com/Z4urce/VRC-Haptic-Pancake/assets/32299536/aae4e3ea-3c35-4a28-b062-92dcdf519ceb)
+![motor_and_nuts](https://github.com/Z4urce/VRC-Haptic-Pancake/assets/32299536/724ca6e0-39e7-44ae-a848-dc76e7cc5d04)
 
 # 4. Applying the pancake on the tracker
 ## V1.0
