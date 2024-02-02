@@ -8,7 +8,7 @@ Sometime trackers other than the Vive ones require a larger intensity multiplier
 * A Tundra tracker through an IO Expansion board starts working over the multiplier of `150.0`
 
 # The over-current problem
-The Vive's out pin's maximum allowed current flow is 16mA. Our recommended motor exceeds this multiple times. We will commence a stress test to get answers to two important questions:
+The Vive's out pin's maximum allowed current flow is 16mA. Our recommended motor exceeds this multiple times. We will commence a stress test to get answers to two questions:
 - Does the Vive tracker have an over-current protection mechanism for similar situations?
 - How long can a Vive tracker vibrate constantly
 
