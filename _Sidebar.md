@@ -1,1 +1,0 @@
-[Ongoing Research](https://github.com/Z4urce/VRC-Haptic-Pancake/wiki/_Ongoing-Research)
