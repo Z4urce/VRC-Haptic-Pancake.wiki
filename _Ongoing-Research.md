@@ -12,4 +12,4 @@ The Vive's out pin's maximum allowed current flow is 16mA. Our recommended motor
 - Does the Vive tracker have an over-current protection mechanism for similar situations?
 - How long can a Vive tracker vibrate constantly
 
-The answers will determine our next step
+The answers will determine our next step. Until them, hooking up a resistor between the motor and the pins seems like a safe solution.
