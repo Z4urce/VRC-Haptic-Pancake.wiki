@@ -20,7 +20,7 @@ The Problem: The Vive's out pin's maximum allowed current flow is 16mA. Our reco
 
 > 3-The actual chip driving the output pogo pin doing the grunt work (behind the 33ohm resistor) is marked as "YK". From some searches/probing/measurements gives this part ( https://assets.nexperia.com/documents/data-sheet/74LVC1G58.pdf ). It can handle 50mA continuous absolute max stressed, ~32mA recommended continuous safe max. So with the 33ohm series resistor  + ~31 ohms of the vibe motor + 21ohm max output resistance of the IC results in a peak current of 38mA @ 3.3V  . This is in between the recommended maximum and the stress maximum of the IC. However the resistor is only rated for 1/20W thermal dissipation ( ~38.5mA max continous flowing through it).
 
-Conclusion:
+**Conclusion:**
 
 Given bullet point 3. I'd really recommend keeping the duty cycle in software to a maximum of  80% on time. (Within a 1 second period, only allow the vibe motor to be on for 800mSec maximum). That remaining 200mSec should allow the IC+resistor to cool down enough (they're tiny parts so they heat/cool down quickly). With the duty cycle limitation in software. No external series resistors/transistors are required to drive a single small vibration motor per tracker.
 
