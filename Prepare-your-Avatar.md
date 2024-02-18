@@ -2,6 +2,7 @@
 1. Add a VRC Contact Receiver component to each bone where you wear your tracker.
 2. Ensure proper positioning, shape type and size.
 3. Enable "Allow Others" in the Filtering settings and disable the other options.
+    - Do not enable "Allow Self" unless you know what you are doing! Enabling it while the receiver collides with another collider on you will result on constant collision. In this case no haptic feedback will be generated.
 4. Define which collision tags will trigger haptics by adding specific collision tags.
 5. Set the Receiver Type to Proximity (currently the only supported type in the bridge app).
 6. Come up with a unique name for the parameter (e.g., 'LeftFootTouched').
