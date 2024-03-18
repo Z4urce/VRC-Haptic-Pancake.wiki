@@ -22,9 +22,10 @@ Snap the motor inside its socket as it is shown on the following picture:
 ![pancake](https://github.com/Z4urce/VRC-Haptic-Pancake/assets/32299536/53a28a3b-872a-41a4-a798-98e3f78e130b)
 
 ## V2.0
-1. Place the motor first (You can peel off the paper from its backside and glue it to its socket)
-2. Insert the motor's cables into the holes located on the side of the nut panel. Red cable goes to the right one, Black/Blue goes to the left one.
-3. Place the nuts inside their sockets and apply pressure to them until it snaps into place.
+1. Strip the isolation off of the wire tips of the motor. Use a stripper or the flame of a lighter. This step is necessary to ensure that the wires will make contacts with the nuts in the 4th step. (There should be at least 5mm of wire exposed)
+2. Place the motor into its designated socket (You can peel off the paper from its backside and glue it to its socket)
+3. Insert the motor's exposed wires into the holes located on the side of the nut panel. Red one goes to the right hole, Black/Blue goes to the left hole.
+4. Place the nuts inside their sockets and apply pressure to them until it snaps into place.
 
 ![motor_and_nuts](https://github.com/Z4urce/VRC-Haptic-Pancake/assets/32299536/724ca6e0-39e7-44ae-a848-dc76e7cc5d04)
 
