@@ -4,7 +4,7 @@
 3. Enable "Allow Others" in the Filtering settings and disable the other options.
     - Do not enable "Allow Self" unless you know what you are doing! Enabling it while the receiver collides with another collider on you will result on constant collision. In this case no haptic feedback will be generated.
 4. Define which collision tags will trigger haptics by adding specific collision tags.
-5. Set the Receiver Type to Proximity (currently the only supported type in the bridge app).
+5. Set the Receiver Type to Proximity.
 6. Come up with a unique name for the parameter (e.g., 'LeftFootTouched').
 
 ![unity](https://github.com/Z4urce/VRC-Haptic-Pancake/assets/32299536/be98b002-d48b-4d81-9b88-004c9c2c5e3a)
