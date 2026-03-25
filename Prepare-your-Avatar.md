@@ -1,5 +1,8 @@
-# 1. Set up the components
-## For each tracker / haptics device…
+For now, this guide covers VRChat avatars, but Haptic Pancake works with Resonite, too.  Resonite documentation will be added later, when free time permits (sorry).
+
+# VRChat
+## 1. Set up the components
+### For each tracker / haptics device…
 1. Add `VRC Contact Receiver` components to the Armature bone where you wear your tracker.
    - If you prefer to use a modular avatar system (e.g. VRCFury), see [modular avatar setup](#modular-avatar-setup).
 2. Ensure proper positioning, shape type and size.
@@ -15,8 +18,8 @@
 
 ![Screenshot of Unity interface showing a VRC Contact Receiver overlaid on a fox footpaw.  The contact is set for HapticFootRight and follows the settings described above.](https://github.com/user-attachments/assets/a4f66a46-c195-4339-8734-ecd40212f67f)
 
-## Recommendations
-### Parameter names
+### Recommendations
+#### Parameter names
 
 > [!TIP]
 > The Haptic Bridge App has presets to quickly assign these names to trackers.  You can still use custom names.
@@ -33,7 +36,7 @@ Name | Remarks
 `HapticFootLeft` |
 `HapticFootRight` |
 
-### Contact placement
+#### Contact placement
 
 > [!TIP]
 > Most avatars' default VRC Contact Senders are too small.  You might want to make your VRC Contact Receivers oversized (as shown below) to compensate.
@@ -44,7 +47,7 @@ Name | Remarks
 
 Feel free to experiment!  This is just to help you get started.
 
-## Modular avatar setup
+### Modular avatar setup
 > [!NOTE]
 > This is optional and just helps with reusing and sharing your haptics setup.
 
@@ -54,7 +57,7 @@ For example, with VRCFury…
 
 ![Screenshot of Unity interface showing a VRCFury Armature Link attached to a game object with a VRC Contact Receiver.  VRCFury is set to link game object 'HapticsFootRight' with Avatar Bone 'Foot Right'.](https://github.com/user-attachments/assets/7f96a1fe-167b-4c9d-9719-4ce8387fc7b5)
 
-# 2. Upload and test
+## 2. Upload and test
 
 > [!NOTE]  
 > While VRC Gesture Manager works great for testing inside Unity, you'll want to make sure VRChat itself recognizes your contacts.
@@ -75,21 +78,21 @@ For example, with VRCFury…
 
 You are now ready to [use the 'Haptic Pancake Bridge' app](https://github.com/Z4urce/VRC-Haptic-Pancake/wiki/Use-the-'Haptic-Pancake-Bridge'-app)! 🎉
 
-## Examples
+### Examples
 
-### Contacts overlay
+#### Contacts overlay
 
 *Notice how the blue cylinders along the arms, legs, and paws are following the limbs they're attached to.*
 
 ![Screenshot of VRChat showing a fox avatar with many blue and yellow spheres showing contact points.  The blue ones along the arms/legs/etc are positioned appropriately to follow the actual limbs in a sitting pose.](https://github.com/user-attachments/assets/5a8992f1-52a2-422f-8468-07273cef669e)
 
-### Avatar debug parameter view
+#### Avatar debug parameter view
 
 *Look for the `Haptic[…]` parameter names in the list of debug values.  If a friend runs into you, those values should change.*
 
 ![Screenshot of VRChat's Avatar Debug View showing all avatar parameters, with various 'Haptic[...]' parameters underlined to show that they are present.](https://github.com/user-attachments/assets/35247f7b-8a51-4d9f-afdb-7af62f2a7a35)
 
-# 3. Troubleshooting
+## 3. Troubleshooting
 
 In the past, VRChat needed you to clear the OSC directory if you edited an existing avatar.  Nowadays, VRChat should handle this correctly.
 
@@ -99,3 +102,7 @@ OS      | Typical path
 --------|-----
 Windows | `%APPDATA%..\LocalLow\VRChat\VRChat\OSC\`
 Linux   | `$HOME/.local/share/Steam/steamapps/compatdata/438100/pfx/drive_c/users/steamuser/AppData/LocalLow/VRChat/VRChat/OSC/`
+
+# Resonite
+
+An official guide will come later.  For now, check the Haptic Pancake community chat (Discord) or ask folks in Resonite for help.
