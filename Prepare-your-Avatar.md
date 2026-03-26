@@ -1,4 +1,6 @@
-For now, this guide covers VRChat avatars, but Haptic Pancake works with Resonite, too.  Resonite documentation will be added later, when free time permits (sorry).
+Jump to section…
+* [VRChat](#vrchat)
+* [Resonite](#resonite)
 
 # VRChat
 ## 1. Set up the components
@@ -105,4 +107,4 @@ Linux   | `$HOME/.local/share/Steam/steamapps/compatdata/438100/pfx/drive_c/user
 
 # Resonite
 
-An official guide will come later.  For now, check the Haptic Pancake community chat (Discord) or ask folks in Resonite for help.
+An official guide will come later, when as free time permits.  For now, check the Haptic Pancake community chat (Discord) or ask folks in Resonite for help.
