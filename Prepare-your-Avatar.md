@@ -107,4 +107,4 @@ Linux   | `$HOME/.local/share/Steam/steamapps/compatdata/438100/pfx/drive_c/user
 
 # Resonite
 
-An official guide will come later, when as free time permits.  For now, check the Haptic Pancake community chat (Discord) or ask folks in Resonite for help.
+An official guide will come later, when free time permits.  For now, check the Haptic Pancake community chat (Discord) or ask folks in Resonite for help.
