@@ -2,7 +2,7 @@
 
 1. Download the newest version on the [Releases](https://github.com/Z4urce/VRC-Haptic-Pancake/releases) page.
 2. Save `hapticpancake_windows.exe` or `hapticpancake_linux` somewhere safe.
-   * For launch with VR to work (optional), SteamVR/etc needs the app to stay in one spot.
+   * For auto-launching with VR to work (optional), SteamVR/etc needs the app to stay in one spot.
 
 > [!WARNING]
 > **Do not** store the app in a protected/admin folder, e.g. avoid `C:\Program Files`.  The app needs to save its own settings file.
