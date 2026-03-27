@@ -1,11 +1,20 @@
 # 1. Download the app
-Find the newest version on the [Releases](https://github.com/Z4urce/VRC-Haptic-Pancake/releases) page. Download the .exe file from there.
+
+1. Download the newest version on the [Releases](https://github.com/Z4urce/VRC-Haptic-Pancake/releases) page.
+2. Save `hapticpancake_windows.exe` or `hapticpancake_linux` somewhere safe.
+   * For launch with VR to work (optional), SteamVR/etc needs the app to stay in one spot.
+
+> [!WARNING]
+> **Do not** store the app in a protected/admin folder, e.g. avoid `C:\Program Files`.  The app needs to save its own settings file.
 
 # 2. Run the app
-You can either execute the downloaded .exe file or run the `BridgeApp/main.py` using Python.
 
-⚠️ A false positive virus alert may happen when executing the .exe file. (I don't really know why, but I'm investigating the case)
-Please use Python to run `BridgeApp/main.py` in this case.
+1. Run the downloaded Windows `.exe` or Linux bundled app.
+2. If prompted, allow the app in your firewall.
+   * The bridge app listens for incoming OSC/WebSocket messages and mDNS broadcasts (OSCQuery).
+
+> [!NOTE]  
+> You might get a false positive virus alert given how this app is built ([PyInstaller](https://pyinstaller.org)).  If you can't bypass that, download this repository and run `BridgeApp/main.py` using Python.
 
 # 3. Setting up your trackers
 ⚠️ The app requires SteamVR running in the background to be able to communicate with the trackers.
