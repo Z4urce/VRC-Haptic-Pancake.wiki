@@ -64,19 +64,19 @@ For example, with VRCFury…
 > [!NOTE]  
 > While VRC Gesture Manager works great for testing inside Unity, you'll want to make sure VRChat itself recognizes your contacts.
 
-1. Upload your avatar with the VRChat SDK
-2. Launch VRChat (desktop mode or VR)
-3. Once in a world, switch to your new/edited avatar
-4. Open the Action Menu (radial menu with avatar controls)
-   - <kbd>R</kbd> (Desktop) or `Menu` (VR)
-5. Navigate to Options → Avatar → Avatar Overlay, then select `Contacts` (from default `None`)
-6. Look down at yourself and check if your haptic contacts follow your body movements, chest/feet/etc
-7. Open the Action Menu again, setting Avatar Overlay back to `None`
-8. Up one level in the main Options → Avatar menu, toggle on `Debug`
-9. Use <kbd>Page Down</kbd> and <kbd>Page Up</kbd> (Desktop) or the clickable buttons (VR) to find the parameters you picked above
+1. Upload your avatar with the VRChat SDK.
+2. Launch VRChat (desktop mode or VR).
+3. Once in a world, switch to your new/edited avatar.
+4. Open the Action Menu (radial menu with avatar controls).
+   - <kbd>R</kbd> (Desktop) or `Menu` (VR).
+5. Navigate to Options → Avatar → Avatar Overlay, then select `Contacts` (from default `None`).
+6. Look down at yourself and check if your haptic contacts follow your body movements, chest/feet/etc.
+7. Open the Action Menu again, setting Avatar Overlay back to `None`.
+8. Up one level in the main Options → Avatar menu, toggle on `Debug`.
+9. Use <kbd>Page Down</kbd> and <kbd>Page Up</kbd> (Desktop) or the clickable buttons (VR) to find the parameters you picked above.
    - It might help to look back at the [recommended names](#parameter-names).
    - **Bonus:** Find a friend and ask them to walk into you, intersecting with your avatar.  The values should jump from `0.0` to `1.0` depending on how close they are to the center of that contact.
-10. Toggle off the `Debug` view
+10. Toggle off the `Debug` view.
 
 You are now ready to [use the 'Haptic Pancake Bridge' app](https://github.com/Z4urce/VRC-Haptic-Pancake/wiki/Use-the-'Haptic-Pancake-Bridge'-app)! 🎉
 
