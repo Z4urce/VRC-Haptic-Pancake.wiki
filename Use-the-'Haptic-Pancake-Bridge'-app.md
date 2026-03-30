@@ -160,7 +160,7 @@ With VRChat and the Haptic Pancake bridge app both open, press the `Debug` butto
 
 *After every troubleshooting step, try moving around again in VRChat to send new OSC data.*
 
-1. Make sure `OSC` [is turned on in VRChat](#vrchat).
+1. Make sure `OSC` is [turned on in VRChat](#vrchat).
 2. Try moving around - parameters only show up when their value changes.
 3. Press `Apply` button in `Server settings`.
    - If `Auto-detect port (OSCQuery)` is checked, VRChat should show a quick pop up of `Sending OSC data to: […]`.
