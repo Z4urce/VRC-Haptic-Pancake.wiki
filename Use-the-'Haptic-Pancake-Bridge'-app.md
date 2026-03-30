@@ -170,6 +170,10 @@ With VRChat and the Haptic Pancake bridge app both open, press the `Debug` butto
 5. Last resort, try restarting your computer and/or network.
    - This has actually helped someone - networking is cursed.
 
+#### Example: OSCQuery success
+
+![Screenshot of VRChat showing the 'Sending OSC data to […]' popup, a semi-transparent small blue notification in the middle of the screen](https://github.com/user-attachments/assets/92e946f7-1738-4145-8798-0660a31ba608)
+
 ### Parameters found, but no haptics (`0 matching addresses`)
 
 1. Make sure you're using the right avatar.
