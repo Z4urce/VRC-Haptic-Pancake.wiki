@@ -121,7 +121,7 @@ An official guide will come later, when free time permits.  For now, check the H
   - `OSC (VRChat)` for OSC compatible software, includes OSCQuery.
   - `WebSocket (Resonite)` for WebSocket-based software.
 * **Auto-detect port (OSCQuery):** For OSC, automatically register an available port.
-  - Uncheck this if you have issues getting VRChat/etc to detect Haptic Pancake
+  - Uncheck this if you have issues getting VRChat/etc to detect Haptic Pancake.
 * **Address:** Choose what server address is used for listening.
   - Keep the default of `127.0.0.1` unless you need to receive input from another computer.
 * **Port:** Pick which port the bridge app listens on, e.g. to avoid conflicts.
@@ -131,7 +131,7 @@ An official guide will come later, when free time permits.  For now, check the H
 
 ## Troubleshooting trackers
 
-Follow these steps if the `Identify` button does not work.
+Follow these steps if the tracker doesn't show up at all or the `Identify` button doesn't work.
 
 ### Tracker doesn't show in bridge app
 
