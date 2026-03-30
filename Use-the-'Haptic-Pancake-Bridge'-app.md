@@ -67,7 +67,7 @@ An official guide will come later, when free time permits.  For now, check the H
 > [!NOTE]
 > This is optional.  Most of these settings are up to your preference.  Feel free to experiment!
 
-## Haptics settings
+## Haptic settings
 
 ![Screenshot of bridge app showing a section called 'Haptic settings', description follows](https://github.com/user-attachments/assets/985b7e8c-474d-46bd-bed6-bb3be27c77b6)
 
