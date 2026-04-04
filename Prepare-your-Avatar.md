@@ -45,7 +45,7 @@ Name | Remarks
 
 *Click/tap image for full view.*
 
-<a href="https://github.com/user-attachments/assets/257acc08-40e4-4a2b-8c48-953c9fb485c8"><img width="384" height="444" alt="Collage of Unity screenshots showing VRC Contact Receivers lined up with the arms, legs, chest, hips, and paws, for both plantigrade and digitigrade leg/foot style.  The contacts are all slightly bigger than the limb/body part." src="https://github.com/user-attachments/assets/257acc08-40e4-4a2b-8c48-953c9fb485c8" /></a>
+<a href="https://github.com/user-attachments/assets/6bfb6b3c-aa8d-4868-bec5-0664e9b2a541"><img width="384" height="444" alt="Collage of Unity screenshots showing VRC Contact Receivers lined up with the arms, legs, chest, hips, and paws, for both plantigrade and digitigrade leg/foot style.  The contacts are all slightly bigger than the limb/body part." src="https://github.com/user-attachments/assets/6bfb6b3c-aa8d-4868-bec5-0664e9b2a541" /></a>
 
 Feel free to experiment!  This is just to help you get started.
 
