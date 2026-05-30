@@ -182,7 +182,7 @@ With VRChat and the Haptic Pancake bridge app both open, press the `Debug` butto
    - Haptics parameters only show up when their value changes.
 3. Check your avatar interaction settings - VRChat defaults to friends only.
    - Friend someone, or both you and the other person need to set interactions to `Everyone`.
-   - If the other person can mess with PhysBones (head/fluff/tail/etc), this is not the problem.
+   - This might still be the problem even if the other person can mess with PhysBones (head/fluff/tail/etc).
 4. Clear the `Filter:` text, check if your parameter shows up under another name.
 5. Revisit the [Upload and test](https://github.com/Z4urce/VRC-Haptic-Pancake/wiki/Prepare-your-Avatar#2-upload-and-test) section of the avatar setup guide, make sure parameters exist in VRChat.
 
